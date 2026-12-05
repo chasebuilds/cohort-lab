@@ -266,6 +266,10 @@ environment that produced them).
   American Statistical Association*, 53(282), 457-481.
 - Greenwood, M. (1926). The Natural Duration of Cancer. *Reports on Public Health and Medical Subjects*, 33.
 
+## Related projects
+
+- [survey-stats](https://github.com/chasebuilds/survey-stats): survey cleaning and weighted crosstabs with significance letters
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
