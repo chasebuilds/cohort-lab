@@ -269,6 +269,7 @@ environment that produced them).
 ## Related projects
 
 - [survey-stats](https://github.com/chasebuilds/survey-stats): survey cleaning and weighted crosstabs with significance letters
+- [ab-stats](https://github.com/chasebuilds/ab-stats): A/B test analyzer with SRM gate, CUPED and sequential looks
 
 ## License
 
