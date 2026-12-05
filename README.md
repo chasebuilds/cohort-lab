@@ -270,6 +270,7 @@ environment that produced them).
 
 - [survey-stats](https://github.com/chasebuilds/survey-stats): survey cleaning and weighted crosstabs with significance letters
 - [ab-stats](https://github.com/chasebuilds/ab-stats): A/B test analyzer with SRM gate, CUPED and sequential looks
+- [churn-lab](https://github.com/chasebuilds/churn-lab): churn scoring with from-scratch models, calibration and leakage checks
 
 ## License
 
